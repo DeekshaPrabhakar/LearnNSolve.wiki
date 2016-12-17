@@ -1,0 +1,1 @@
+As I start learning stuff, I will randomly add topics to this wiki.
